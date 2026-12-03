@@ -4,8 +4,12 @@
   "description": "اپلیکیشن ارسال پیامک",
   "start_url": "./",
   "display": "standalone",
+  "orientation": "portrait",
+  "id": "/",
   "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "theme_color": "#142253",
+  "lang": "fa",
+  "dir": "rtl",
   "icons": [
     {
       "src": "icon-maskable-512.png",
@@ -18,6 +22,14 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide"
     }
   ]
 }
